@@ -2,7 +2,8 @@
 
 This repository contains a desktop application built with Python and PyQt6 that uses a Gaussian Naive Bayes classifier to predict the presence and severity of heart disease based on patient physiological data.
 The application trains the model upon startup using the provided data file and offers a user-friendly graphical interface for real-time predictions.
----
+
+
 ## Features
 * **Custom Naive Bayes Implementation:** The core classification logic (mean, standard deviation calculation, and prediction probability) is implemented from scratch using fundamental Python libraries (`math`, `csv`).
 * **Desktop GUI:** Built with the PyQt6 framework for a clean, blue-themed, and responsive interface.
@@ -15,9 +16,9 @@ Before running the application, ensure you have Python 3.x installed and the fol
 pip install numpy PyQt6
 ````
 
-### Data File Requirement
+## Data File Requirement
 
-## This application requires a raw data file named **`heartdisease.txt`** in the root directory. This file should contain comma-separated patient data. The expected format and features are based on the popular **Cleveland Heart Disease dataset**.
+ This application requires a raw data file named **`heartdisease.txt`** in the root directory. This file should contain comma-separated patient data. The expected format and features are based on the popular **Cleveland Heart Disease dataset**.
 
 ## ⚙️ How to Run
 
